@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T06:47:46",
-  "vix_now": 17.0,
+  "generated_at": "2026-12-24T06:56:11",
+  "vix_now": 15.680000305175781,
   "vix_max": 25.0,
   "rules": {
     "tp_pct": 15.0,
@@ -9,7 +9,7 @@
   "rows": [
     {
       "symbol": "MRK",
-      "last_price": 136.08,
+      "last_price": 137.88,
       "trend_up": true,
       "vix_ok": true,
       "action": "BUY_CANDIDATE",
@@ -19,7 +19,7 @@
     },
     {
       "symbol": "WMT",
-      "last_price": 121.66,
+      "last_price": 123.35,
       "trend_up": true,
       "vix_ok": true,
       "action": "BUY_CANDIDATE",
@@ -29,7 +29,7 @@
     },
     {
       "symbol": "CAT",
-      "last_price": 581.44,
+      "last_price": 586.4,
       "trend_up": false,
       "vix_ok": true,
       "action": "WAIT",
@@ -39,7 +39,7 @@
     },
     {
       "symbol": "MU",
-      "last_price": 800.0,
+      "last_price": 771.03,
       "trend_up": false,
       "vix_ok": true,
       "action": "WAIT",
@@ -49,7 +49,7 @@
     },
     {
       "symbol": "STX",
-      "last_price": 611.68,
+      "last_price": 606.11,
       "trend_up": false,
       "vix_ok": true,
       "action": "WAIT",
